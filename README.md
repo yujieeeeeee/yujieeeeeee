@@ -2,7 +2,7 @@
 
 I build LLM applications, retrieval systems and small tools that solve everyday problems.
 
-Personal website (Traditional Chinese): [yujieeeeeee.github.io](https://yujieeeeeee.github.io/)
+Personal website (English and Traditional Chinese): [yujieeeeeee.github.io](https://yujieeeeeee.github.io/?lang=en)
 
 | Project | What it does | Built with |
 | --- | --- | --- |
